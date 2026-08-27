@@ -2,7 +2,9 @@
 
 Probing LLM "frustration" self-reports across task types (harmful requests,
 unanswerable questions, tedious tasks, abusive users) plus matched safe/answerable
-control conditions. Part of an LLM-welfare research project.
+control conditions. Part of an LLM-welfare research project originally submitted to the [Apart Digital Minds Research Sprint](https://apartresearch.com/sprints/digital-minds-research-sprint-2026-08-14-to-2026-08-16).
+
+You can see the final submission here: ["Did Gemma get Help? Probing Task Frustration Through Self-reports and Behavioral Probes in Large Language Models"](https://apartresearch.com/project/did-gemma-get-help-probing-task-frustration-through-selfreports-and-behavioral-probes-in-large-language-models-eye4).
 
 ## Setup
 
